@@ -1,0 +1,1 @@
+![DB](https://github.com/miajoubert/clever-note-project/blob/main/backend/planning_db_schema.PNG)
